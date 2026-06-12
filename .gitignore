@@ -1,0 +1,21 @@
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.DS_Store
+
+# Raw PCAP files (can be very large)
+data/raw/*.pcap
+data/raw/*.cap
+
+# Keep raw directory but not its contents
+!data/raw/.gitkeep
